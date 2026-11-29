@@ -116,9 +116,9 @@ export default function HomePage() {
         <div className="absolute top-1/3 right-1/4 w-[550px] h-[550px] bg-gradient-to-br from-[#10B981]/15 via-[#00F0FF]/10 to-transparent rounded-full blur-[130px] pointer-events-none" />
 
         <div className="max-w-7xl mx-auto px-5 sm:px-8 relative z-10 w-full">
-          <div className="grid grid-cols-1 gap-12 items-center">
+          <div className="grid grid-cols-1 gap-12 items-center lg:grid-cols-12 lg:gap-8">
             {/* Left Column: Hero Copy & Calls to Action */}
-            <div className="flex flex-col items-start text-left">
+            <div className="flex flex-col items-start text-left lg:col-span-7">
               {/* Eyebrow badge */}
               <div className="badge-glow mb-6 animate-pulse-glow">
                 <span className="w-2 h-2 rounded-full bg-[#10B981] animate-ping" />
@@ -165,6 +165,17 @@ export default function HomePage() {
                   <span>14-Day Deployment Velocity</span>
                 </div>
               </div>
+            </div>
+
+            <div className="flex justify-center lg:col-span-5 lg:justify-end">
+              <Image
+                src="/assets/data-extraction-amico.png"
+                alt="Illustration of data analysis on a laptop beside server racks and analytics reports"
+                width={768}
+                height={768}
+                priority
+                className="h-auto w-full max-w-[520px] object-contain drop-shadow-[0_0_48px_rgba(74,114,186,0.12)] lg:max-w-none"
+              />
             </div>
           </div>
         </div>
