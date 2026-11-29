@@ -2,7 +2,6 @@ import Link from "next/link";
 import Image from "next/image";
 import type { Metadata } from "next";
 import { ArrowUpRight, ArrowRight, Sparkles, CheckCircle2, Shield, Zap, TrendingUp, Layers, Cpu, Globe, Workflow, BarChart3, Target, Search } from "lucide-react";
-import { HeroCanvas } from "@/components/home/HeroCanvas";
 import { StatsCounter } from "@/components/home/StatsCounter";
 import { ProcessSection } from "@/components/home/ProcessSection";
 import { FaqAccordion } from "@/components/home/FaqAccordion";
@@ -117,9 +116,9 @@ export default function HomePage() {
         <div className="absolute top-1/3 right-1/4 w-[550px] h-[550px] bg-gradient-to-br from-[#10B981]/15 via-[#00F0FF]/10 to-transparent rounded-full blur-[130px] pointer-events-none" />
 
         <div className="max-w-7xl mx-auto px-5 sm:px-8 relative z-10 w-full">
-          <div className="grid lg:grid-cols-12 gap-12 lg:gap-8 items-center">
+          <div className="grid grid-cols-1 gap-12 items-center">
             {/* Left Column: Hero Copy & Calls to Action */}
-            <div className="lg:col-span-7 flex flex-col items-start text-left">
+            <div className="flex flex-col items-start text-left">
               {/* Eyebrow badge */}
               <div className="badge-glow mb-6 animate-pulse-glow">
                 <span className="w-2 h-2 rounded-full bg-[#10B981] animate-ping" />
@@ -166,11 +165,6 @@ export default function HomePage() {
                   <span>14-Day Deployment Velocity</span>
                 </div>
               </div>
-            </div>
-
-            {/* Right Column: 3D Three.js Interactive Floating Core */}
-            <div className="hidden lg:col-span-5 lg:relative lg:w-full lg:flex lg:items-center lg:justify-center">
-              <HeroCanvas />
             </div>
           </div>
         </div>
