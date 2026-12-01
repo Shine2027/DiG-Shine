@@ -169,8 +169,8 @@ export default function HomePage() {
 
             <div className="flex justify-center lg:col-span-5 lg:justify-end">
               <Image
-                src="/assets/data-extraction-amico.png"
-                alt="Illustration of data analysis on a laptop beside server racks and analytics reports"
+                src="/assets/neon-isometric-tech-dashboard.png"
+                alt="Neon isometric analytics dashboard with laptop, server racks, charts, and reports"
                 width={768}
                 height={768}
                 priority
